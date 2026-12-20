@@ -1,6 +1,41 @@
+<!-- ENRICHED_LAYOUT -->
 # 🤖 Machine Learning Interview Questions & Approach
 
 [🏠 Master Index](../../README.md) | [⭐ Cerebral Palsy Top Links](../../cerebral-palsy-top-links.md) | [← Previous: Data Science Interview Topics](./data-science-interview-topics.md) | [🔗 AI & CV Links](../../01-ai-ml-computer-vision/links.md)
+
+![ml-interview-qa.md Banner](https://img.shields.io/badge/Organized%20Guides%20%26%20Notes-Ml%20Interview%20Qa-14b8a6?style=for-the-badge)
+
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
+
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+
+</details>
+
+## Overview
+
+This guide distills structured notes, roadmaps, and references from your workspace into a clean, readable format ready to apply to software engineering, data science, and Cerebral Palsy projects.
+
+## Folder Tree
+
+```text
+ai-and-data-science/
+├── ai-books-and-courses.md
+├── ai-foundations-roadmap.md
+├── ai-project-ideas.md
+├── data-science-core-concepts.md
+├── data-science-interview-topics.md
+├── ml-accuracy-and-data-science-projects.md
+└── ml-interview-qa.md  <-- (this file)
+```
+
+## Quick Bash Setup
+
+```bash
+ls -la d:/Resourses/guides/
+```
 
 > Source: `Important questions to ace your machine learning interview with an approach to answer.txt`
 

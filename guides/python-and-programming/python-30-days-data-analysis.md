@@ -1,6 +1,38 @@
+<!-- ENRICHED_LAYOUT -->
 # 📅 30-Day Roadmap to Learn Python for Data Analysis
 
 [🏠 Master Index](../../README.md) | [⭐ Cerebral Palsy Top Links](../../cerebral-palsy-top-links.md) | [← Previous: Python Roadmap](./python-complete-roadmap.md) | [Next: Python Project Ideas →](./python-project-ideas.md)
+
+![python-30-days-data-analysis.md Banner](https://img.shields.io/badge/Organized%20Guides%20%26%20Notes-Python%2030%20Days%20Data%20Analysis-14b8a6?style=for-the-badge)
+
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
+
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+
+</details>
+
+## Overview
+
+This guide distills structured notes, roadmaps, and references from your workspace into a clean, readable format ready to apply to software engineering, data science, and Cerebral Palsy projects.
+
+## Folder Tree
+
+```text
+python-and-programming/
+├── libraries-and-frameworks-by-language.md
+├── python-30-days-data-analysis.md  <-- (this file)
+├── python-complete-roadmap.md
+└── python-project-ideas.md
+```
+
+## Quick Bash Setup
+
+```bash
+ls -la d:/Resourses/guides/
+```
 
 > Source: `python.txt`
 

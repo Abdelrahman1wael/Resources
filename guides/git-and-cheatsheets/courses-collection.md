@@ -1,6 +1,44 @@
+<!-- ENRICHED_LAYOUT -->
 # 🎓 Free Courses & Mega Resources Collection
 
 [🏠 Master Index](../../README.md) | [⭐ Cerebral Palsy Top Links](../../cerebral-palsy-top-links.md) | [← Previous: Developer Cheat Sheets](./developer-cheatsheets.md) | [🔗 Learning Roadmaps Links](../../06-learning-roadmaps-and-courses/links.md)
+
+![courses-collection.md Banner](https://img.shields.io/badge/Organized%20Guides%20%26%20Notes-Courses%20Collection-14b8a6?style=for-the-badge)
+
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
+
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+- [🧠 Data Science & AI](#-data-science-ai)
+- [📱 Mobile Development](#-mobile-development)
+- [🎨 Design & Creative Courses](#-design-creative-courses)
+- [💼 Freelancing](#-freelancing)
+- [☁️ Cybersecurity & Cloud](#-cybersecurity-cloud)
+
+</details>
+
+## Overview
+
+This guide distills structured notes, roadmaps, and references from your workspace into a clean, readable format ready to apply to software engineering, data science, and Cerebral Palsy projects.
+
+## Folder Tree
+
+```text
+git-and-cheatsheets/
+├── courses-collection.md  <-- (this file)
+├── developer-cheatsheets.md
+├── git-commands-reference.md
+├── learn-new-skills-free.md
+└── quick-roadmaps.md
+```
+
+## Quick Bash Setup
+
+```bash
+ls -la d:/Resourses/guides/
+```
 
 > Source: `mega.txt`
 
@@ -24,5 +62,4 @@
 ## ☁️ Cybersecurity & Cloud
 10. **Certified Cloud Security Professional (CCSP):** [MEGA Folder](https://mega.nz/folder/MnphVBBQ#JaCCZ1W_X_ORdK2feEI9FQ)
 11. **SOC Diploma Material:** [MEGA Folder](https://mega.nz/folder/oF0DTJya#Fb1DUh32qtuot5PJuX5z9Q)
-12. **Free Certifications Repository:** [github.com/cloudcommunity/Free-Certifications](https://github.com/cloudcommunity/Free-Certifications)
 13. **Free Books Library:** [welib.org](http://welib.org)

@@ -1,58 +1,45 @@
-# Learning Roadmaps, Courses, Books & Cheat Sheets
+<!-- ENRICHED_LAYOUT -->
+# 📂 06-learning-roadmaps-and-courses — Split Files Index
 
-[🏠 Master Index](../README.md) | [⭐ Cerebral Palsy Top Links](../cerebral-palsy-top-links.md) | [← Previous: Assistive Tech, Accessibility & Hardware/Robotics](../05-assistive-hardware-and-accessibility/links.md) | [Next: Problem Solving, Competitive Programming & Careers →](../07-problem-solving-and-careers/links.md)
+[🏠 Master Index](../README.md) | [⭐ Cerebral Palsy Hub](../cerebral-palsy-top-links.md)
 
-Total unique links in this folder: **47**
+![links.md Banner](https://img.shields.io/badge/Learning%20Roadmaps%20%26%20Courses-Links-8b5cf6?style=for-the-badge)
 
-| # | Link | CP Relevance | How It Helps in Cerebral Palsy | Source File(s) |
-|---|---|---|---|---|
-| 1 | [https://applieddigitalskills.withgoogle.com/c/college-and-continuing-education-uk/en-uk/research-and-writing/plan-your-paper/brainstorm-ideas.html](https://applieddigitalskills.withgoogle.com/c/college-and-continuing-education-uk/en-uk/research-and-writing/plan-your-paper/brainstorm-ideas.html) | **Medium** | Research & paper-planning guide—helps structure literature reviews and project proposals on Cerebral Palsy. | `extracted_content.txt` |
-| 2 | [https://ashutoshtripathi.com/2022/04/17/practice-problems-on-hypothesis-testing/](https://ashutoshtripathi.com/2022/04/17/practice-problems-on-hypothesis-testing/) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 3 | [https://byjus.com/maths/probability-questions/](https://byjus.com/maths/probability-questions/) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 4 | [https://ecampusontario.pressbooks.pub/introstats/chapter/7-4-confidence-intervals-for-a-population-proportion/](https://ecampusontario.pressbooks.pub/introstats/chapter/7-4-confidence-intervals-for-a-population-proportion/) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 5 | [https://homework.study.com/learn/sampling-distribution-questions-and-answers.html](https://homework.study.com/learn/sampling-distribution-questions-and-answers.html) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 6 | [https://thirdspacelearning.com/blog/probability-questions/](https://thirdspacelearning.com/blog/probability-questions/) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 7 | [https://www.hitbullseye.com/Probability-Examples.php](https://www.hitbullseye.com/Probability-Examples.php) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 8 | [https://www.probabilitycourse.com/chapter3/3_1_6_solved3_1.php](https://www.probabilitycourse.com/chapter3/3_1_6_solved3_1.php) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 9 | [https://www.probabilitycourse.com/chapter4/4_1_4_solved4_1.php](https://www.probabilitycourse.com/chapter4/4_1_4_solved4_1.php) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 10 | [https://www.probabilitycourse.com/chapter4/4_2_6_solved4_2.php](https://www.probabilitycourse.com/chapter4/4_2_6_solved4_2.php) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 11 | [https://www.statisticshowto.com/probability-and-statistics/hypothesis-testing/](https://www.statisticshowto.com/probability-and-statistics/hypothesis-testing/) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 12 | [https://www.testprepreview.com/modules/probabilty.htm](https://www.testprepreview.com/modules/probabilty.htm) | **Medium** | Statistics, probability, or Data Science course/cheatsheet—builds the statistical foundation needed to validate Cerebral Palsy clinical & ML models. | `extracted_content.txt` |
-| 13 | [http://scrimba.com](http://scrimba.com) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `Learn New Skills FREE.txt` |
-| 14 | [http://welib.org](http://welib.org) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `mega.txt` |
-| 15 | [https://azure.microsoft.com/](https://azure.microsoft.com/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `apis.txt` |
-| 16 | [https://cloud.google.com/](https://cloud.google.com/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `apis.txt` |
-| 17 | [https://dataanalytics.beehiiv.com/p/data](https://dataanalytics.beehiiv.com/p/data) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `good list of cheat sheets for programmers.txt` |
-| 18 | [https://grow.google/intl/uk/courses-and-tools/](https://grow.google/intl/uk/courses-and-tools/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `jobs.txt` |
-| 19 | [https://introcs.cs.princeton.edu/java/11cheatsheet/](https://introcs.cs.princeton.edu/java/11cheatsheet/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `good list of cheat sheets for programmers.txt` |
-| 20 | [https://oxfordhousebcn.com/en/4-conditionals-in-english-and-when-to-use-them/](https://oxfordhousebcn.com/en/4-conditionals-in-english-and-when-to-use-them/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 21 | [https://preply.com/](https://preply.com/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 22 | [https://readtheory.org/](https://readtheory.org/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 23 | [https://roadmap.sh/roadmaps](https://roadmap.sh/roadmaps) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 24 | [https://sanfoundry.com/1000-object-oriented-programming-oops-questions-answers/](https://sanfoundry.com/1000-object-oriented-programming-oops-questions-answers/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 25 | [https://t.me/englishlearnerspro](https://t.me/englishlearnerspro) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `Learn New Skills FREE.txt` |
-| 26 | [https://t.me/excel_analyst](https://t.me/excel_analyst) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `Essential Topics to Master Data Science Interviews.txt, Learn New Skills FREE.txt` |
-| 27 | [https://t.me/free4unow_backup](https://t.me/free4unow_backup) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `apis.txt` |
-| 28 | [https://t.me/free4unow_backup/684](https://t.me/free4unow_backup/684) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `Quick Roadmaps to start learning something new before 2025.txt` |
-| 29 | [https://t.me/PowerBI_analyst](https://t.me/PowerBI_analyst) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `Essential Topics to Master Data Science Interviews.txt` |
-| 30 | [https://teracourses.com/en](https://teracourses.com/en) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `jobs.txt` |
-| 31 | [https://tr.pdfdrive.com/](https://tr.pdfdrive.com/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `jobs.txt` |
-| 32 | [https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf](https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `good list of cheat sheets for programmers.txt` |
-| 33 | [https://www.brainkart.com/article/Best-First-Search--Concept,-Algorithm,-Implementation,-Advantages,-Disadvantages_8881/](https://www.brainkart.com/article/Best-First-Search--Concept,-Algorithm,-Implementation,-Advantages,-Disadvantages_8881/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 34 | [https://www.classcentral.com/](https://www.classcentral.com/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `jobs.txt` |
-| 35 | [https://www.coursera.org/](https://www.coursera.org/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `apis.txt` |
-| 36 | [https://www.episoden.com/en/](https://www.episoden.com/en/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 37 | [https://www.freecodecamp.org/](https://www.freecodecamp.org/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `apis.txt, extracted_content.txt` |
-| 38 | [https://www.futurelearn.com/info/courses/block-to-text-based-programming/0/steps/39492](https://www.futurelearn.com/info/courses/block-to-text-based-programming/0/steps/39492) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 39 | [https://www.interviewbit.com/courses/programming/](https://www.interviewbit.com/courses/programming/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 40 | [https://www.mygreatlearning.com/blog/representing-graphs-in-data-structures/](https://www.mygreatlearning.com/blog/representing-graphs-in-data-structures/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 41 | [https://www.netacad.com/catalogs/learn](https://www.netacad.com/catalogs/learn) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `jobs.txt` |
-| 42 | [https://www.professormesser.com/](https://www.professormesser.com/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 43 | [https://www.sanfoundry.com/1000-computer-graphics-questions-answers/](https://www.sanfoundry.com/1000-computer-graphics-questions-answers/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 44 | [https://www.sanfoundry.com/matlab-questions-answers-simulation-1/](https://www.sanfoundry.com/matlab-questions-answers-simulation-1/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 45 | [https://www.tutorialspoint.com/programming_methodologies/programming_methodologies_introduction.htm](https://www.tutorialspoint.com/programming_methodologies/programming_methodologies_introduction.htm) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
-| 46 | [https://www.udemy.com/](https://www.udemy.com/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `apis.txt` |
-| 47 | [https://www.udemy.com/course/java-se-programming/](https://www.udemy.com/course/java-se-programming/) | **Low** | General technical course, roadmap, or skill-building link—supports broader software/engineering skills. | `extracted_content.txt` |
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
 
----
-[🏠 Master Index](../README.md) | [⭐ Cerebral Palsy Top Links](../cerebral-palsy-top-links.md) | [← Previous: Assistive Tech, Accessibility & Hardware/Robotics](../05-assistive-hardware-and-accessibility/links.md) | [Next: Problem Solving, Competitive Programming & Careers →](../07-problem-solving-and-careers/links.md)
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+
+</details>
+
+## Overview
+
+This document compiles statistics, probability, research planning, and free technical learning platforms to build the mathematical and engineering foundation behind clinical AI and assistive apps.
+
+## Folder Tree
+
+```text
+06-learning-roadmaps-and-courses/
+├── cheatsheets-and-certs.md
+├── links.md  <-- (this file)
+├── roadmaps-and-free-platforms.md
+└── statistics-math-and-research.md
+```
+
+## Quick Bash Setup
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # or .venv\Scripts\activate on Windows
+pip install numpy pandas scipy scikit-learn
+```
+
+All **46 active links** in `06-learning-roadmaps-and-courses/` have been split into **3 focused Markdown files** (dead links removed):
+
+| # | File | Topic | Links |
+|---|---|---|---:|
+| 1 | [statistics-math-and-research.md](./statistics-math-and-research.md) | 📐 Statistics, Probability & Research Planning | 12 |
+| 2 | [roadmaps-and-free-platforms.md](./roadmaps-and-free-platforms.md) | 🗺️ Learning Roadmaps & Free Course Platforms | 27 |
+| 3 | [cheatsheets-and-certs.md](./cheatsheets-and-certs.md) | 📋 Cheat Sheets, Certifications & Language | 7 |

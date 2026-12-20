@@ -1,4 +1,48 @@
+<!-- ENRICHED_LAYOUT -->
 <h1 align="center">Hi there! 👋 I'm Abdelrahman Wael</h1>
+
+![Abdojoker99 Profile Banner](https://img.shields.io/badge/GitHub%20Profile-AbdoJoker99-1DA1F2?style=for-the-badge&logo=github)
+
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
+
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+- [Tech Stack](#tech-stack)
+- [Contribution Snake](#contribution-snake)
+- [Dynamic Quotes](#dynamic-quotes)
+- [Connect with Me](#connect-with-me)
+
+</details>
+
+## Overview
+
+Personal GitHub profile README for Abdelrahman Wael (`AbdoJoker99`), showcasing programming languages, frameworks, mobile development tools (Flutter/Dart), and contact links for software engineering and Cerebral Palsy assistive-tech collaboration.
+
+## Folder Tree
+
+```text
+Resourses/
+├── Abdojoker99.md  <-- (this file)
+├── cerebral-palsy-top-links.md
+├── 01-ai-ml-computer-vision/
+├── 02-datasets-and-data-sources/
+├── 03-mobile-web-and-backend/
+├── 04-apis-and-dev-tools/
+├── 05-assistive-hardware-and-accessibility/
+├── 06-learning-roadmaps-and-courses/
+├── 07-problem-solving-and-careers/
+├── guides/
+└── organized/
+```
+
+## Quick Bash Setup
+
+```bash
+git clone https://github.com/AbdoJoker99/AbdoJoker99.git
+cd AbdoJoker99
+```
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=1DA1F2&width=700&lines=Welcome+to+my+GitHub+Profile!;Passionate+Software+Engineer;Data+Lover+%26+Problem+Solver;Lifelong+Learner+%26+Innovator;Let's+Build+Awesome+Things!" alt="Typing SVG" />

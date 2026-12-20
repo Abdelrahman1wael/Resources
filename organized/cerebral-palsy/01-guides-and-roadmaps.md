@@ -1,6 +1,42 @@
+<!-- ENRICHED_LAYOUT -->
 # 📖 Guides & Roadmaps for Cerebral Palsy
 
 [⭐ Cerebral Palsy Hub](../../cerebral-palsy-top-links.md) | [🏠 Master Index](../README.md) | [Next →](02-ai-cv-and-speech-aac.md)
+
+![01-guides-and-roadmaps.md Banner](https://img.shields.io/badge/Cerebral%20Palsy%20Focus-01%20Guides%20And%20Roadmaps-e11d48?style=for-the-badge)
+
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
+
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+- [📖 Organized Guides & Roadmaps (Linked for Cerebral Palsy)](#-organized-guides-roadmaps-linked-for-cerebral-palsy)
+
+</details>
+
+## Overview
+
+This file is part of the **Cerebral Palsy** filtered collection, highlighting only the links and guides that directly support assistive apps, gait/posture computer vision, speech/AAC, and clinical datasets.
+
+## Folder Tree
+
+```text
+cerebral-palsy/
+├── 01-guides-and-roadmaps.md  <-- (this file)
+├── 02-ai-cv-and-speech-aac.md
+├── 03-datasets-and-health-data.md
+├── 04-assistive-apps-and-backends.md
+├── 05-apis-collaboration-and-tools.md
+├── 06-assistive-hardware-and-accessibility.md
+└── 07-learning-and-hackathons.md
+```
+
+## Quick Bash Setup
+
+```bash
+ls -la d:/Resourses/organized/cerebral-palsy/
+```
 
 ## 📖 Organized Guides & Roadmaps (Linked for Cerebral Palsy)
 

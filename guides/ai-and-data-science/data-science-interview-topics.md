@@ -1,6 +1,47 @@
+<!-- ENRICHED_LAYOUT -->
 # 🎯 Data Science Interview Topics & Study Guide
 
 [🏠 Master Index](../../README.md) | [⭐ Cerebral Palsy Top Links](../../cerebral-palsy-top-links.md) | [← Previous: Data Science Core Concepts](./data-science-core-concepts.md) | [Next: ML Interview Q&A →](./ml-interview-qa.md)
+
+![data-science-interview-topics.md Banner](https://img.shields.io/badge/Organized%20Guides%20%26%20Notes-Data%20Science%20Interview%20Topics-14b8a6?style=for-the-badge)
+
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
+
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+- [1. SQL](#1-sql)
+- [2. Python for Data](#2-python-for-data)
+- [3. Excel](#3-excel)
+- [4. Power BI](#4-power-bi)
+- [5. Statistics & Experimentation](#5-statistics-experimentation)
+- [6. Product Sense, Soft Skills & Data Engineering](#6-product-sense-soft-skills-data-engineering)
+
+</details>
+
+## Overview
+
+This guide distills structured notes, roadmaps, and references from your workspace into a clean, readable format ready to apply to software engineering, data science, and Cerebral Palsy projects.
+
+## Folder Tree
+
+```text
+ai-and-data-science/
+├── ai-books-and-courses.md
+├── ai-foundations-roadmap.md
+├── ai-project-ideas.md
+├── data-science-core-concepts.md
+├── data-science-interview-topics.md  <-- (this file)
+├── ml-accuracy-and-data-science-projects.md
+└── ml-interview-qa.md
+```
+
+## Quick Bash Setup
+
+```bash
+ls -la d:/Resourses/guides/
+```
 
 > Sources: `Essential Topics to Master Data Science Interviews.txt`, `I have curated the best interview resources to crack Data Science Interviews.txt`
 

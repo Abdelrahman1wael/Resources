@@ -1,6 +1,39 @@
+<!-- ENRICHED_LAYOUT -->
 # 🚀 Learn New Skills Free (16 Topics)
 
 [🏠 Master Index](../../README.md) | [⭐ Cerebral Palsy Top Links](../../cerebral-palsy-top-links.md) | [← Previous: Free Courses Collection](./courses-collection.md) | [🔗 Learning Roadmaps Links](../../06-learning-roadmaps-and-courses/links.md)
+
+![learn-new-skills-free.md Banner](https://img.shields.io/badge/Organized%20Guides%20%26%20Notes-Learn%20New%20Skills%20Free-14b8a6?style=for-the-badge)
+
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
+
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+
+</details>
+
+## Overview
+
+This guide distills structured notes, roadmaps, and references from your workspace into a clean, readable format ready to apply to software engineering, data science, and Cerebral Palsy projects.
+
+## Folder Tree
+
+```text
+git-and-cheatsheets/
+├── courses-collection.md
+├── developer-cheatsheets.md
+├── git-commands-reference.md
+├── learn-new-skills-free.md  <-- (this file)
+└── quick-roadmaps.md
+```
+
+## Quick Bash Setup
+
+```bash
+ls -la d:/Resourses/guides/
+```
 
 > Source: `Learn New Skills FREE.txt`
 

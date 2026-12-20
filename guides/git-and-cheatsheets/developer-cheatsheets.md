@@ -1,6 +1,39 @@
+<!-- ENRICHED_LAYOUT -->
 # 📋 Developer Cheat Sheets
 
 [🏠 Master Index](../../README.md) | [⭐ Cerebral Palsy Top Links](../../cerebral-palsy-top-links.md) | [← Previous: Git Reference](./git-commands-reference.md) | [Next: Courses Collection →](./courses-collection.md)
+
+![developer-cheatsheets.md Banner](https://img.shields.io/badge/Organized%20Guides%20%26%20Notes-Developer%20Cheatsheets-14b8a6?style=for-the-badge)
+
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
+
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+
+</details>
+
+## Overview
+
+This guide distills structured notes, roadmaps, and references from your workspace into a clean, readable format ready to apply to software engineering, data science, and Cerebral Palsy projects.
+
+## Folder Tree
+
+```text
+git-and-cheatsheets/
+├── courses-collection.md
+├── developer-cheatsheets.md  <-- (this file)
+├── git-commands-reference.md
+├── learn-new-skills-free.md
+└── quick-roadmaps.md
+```
+
+## Quick Bash Setup
+
+```bash
+ls -la d:/Resourses/guides/
+```
 
 > Source: `good list of cheat sheets for programmers.txt`
 

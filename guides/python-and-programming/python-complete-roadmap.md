@@ -1,6 +1,45 @@
+<!-- ENRICHED_LAYOUT -->
 # 🐍 Python Complete Programming Roadmap
 
 [🏠 Master Index](../../README.md) | [⭐ Cerebral Palsy Top Links](../../cerebral-palsy-top-links.md) | [🔗 Mobile, Web & Backend Links](../../03-mobile-web-and-backend/links.md) | [Next: 30-Day Data Analysis →](./python-30-days-data-analysis.md)
+
+![python-complete-roadmap.md Banner](https://img.shields.io/badge/Organized%20Guides%20%26%20Notes-Python%20Complete%20Roadmap-14b8a6?style=for-the-badge)
+
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
+
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+- [Step 1: Learn the Basics (1–2 weeks)](#step-1-learn-the-basics-12-weeks)
+- [Step 2: Control Flow and Loops (1 week)](#step-2-control-flow-and-loops-1-week)
+- [Step 3: Data Structures in Python (1–2 weeks)](#step-3-data-structures-in-python-12-weeks)
+- [Step 4: Functions (1 week)](#step-4-functions-1-week)
+- [Step 5: File Handling and Exceptions (1 week)](#step-5-file-handling-and-exceptions-1-week)
+- [Step 6: Object-Oriented Programming (1–2 weeks)](#step-6-object-oriented-programming-12-weeks)
+- [Step 7: Choose a Specialization Track](#step-7-choose-a-specialization-track)
+
+</details>
+
+## Overview
+
+This guide distills structured notes, roadmaps, and references from your workspace into a clean, readable format ready to apply to software engineering, data science, and Cerebral Palsy projects.
+
+## Folder Tree
+
+```text
+python-and-programming/
+├── libraries-and-frameworks-by-language.md
+├── python-30-days-data-analysis.md
+├── python-complete-roadmap.md  <-- (this file)
+└── python-project-ideas.md
+```
+
+## Quick Bash Setup
+
+```bash
+ls -la d:/Resourses/guides/
+```
 
 > Source: `Let me explain all the major programming languages in detail so you can better understand which one would be the best fit for you starting with Python .txt`
 

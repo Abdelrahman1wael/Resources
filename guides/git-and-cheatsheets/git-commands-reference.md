@@ -1,6 +1,39 @@
+<!-- ENRICHED_LAYOUT -->
 # 🌿 Git Commands Quick Reference
 
 [🏠 Master Index](../../README.md) | [⭐ Cerebral Palsy Top Links](../../cerebral-palsy-top-links.md) | [Next: Developer Cheat Sheets →](./developer-cheatsheets.md)
+
+![git-commands-reference.md Banner](https://img.shields.io/badge/Organized%20Guides%20%26%20Notes-Git%20Commands%20Reference-14b8a6?style=for-the-badge)
+
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
+
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+
+</details>
+
+## Overview
+
+This guide distills structured notes, roadmaps, and references from your workspace into a clean, readable format ready to apply to software engineering, data science, and Cerebral Palsy projects.
+
+## Folder Tree
+
+```text
+git-and-cheatsheets/
+├── courses-collection.md
+├── developer-cheatsheets.md
+├── git-commands-reference.md  <-- (this file)
+├── learn-new-skills-free.md
+└── quick-roadmaps.md
+```
+
+## Quick Bash Setup
+
+```bash
+ls -la d:/Resourses/guides/
+```
 
 > Source: `Git is only this much.txt`
 

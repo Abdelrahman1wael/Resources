@@ -1,18 +1,42 @@
-# Assistive Tech, Accessibility & Hardware/Robotics
+<!-- ENRICHED_LAYOUT -->
+# 📂 05-assistive-hardware-and-accessibility — Split Files Index
 
-[🏠 Master Index](../README.md) | [⭐ Cerebral Palsy Top Links](../cerebral-palsy-top-links.md) | [← Previous: APIs, GitHub, Playgrounds & Dev Tools](../04-apis-and-dev-tools/links.md) | [Next: Learning Roadmaps, Courses, Books & Cheat Sheets →](../06-learning-roadmaps-and-courses/links.md)
+[🏠 Master Index](../README.md) | [⭐ Cerebral Palsy Hub](../cerebral-palsy-top-links.md)
 
-Total unique links in this folder: **7**
+![links.md Banner](https://img.shields.io/badge/Assistive%20Hardware%20%26%20Robotics-Links-ec4899?style=for-the-badge)
 
-| # | Link | CP Relevance | How It Helps in Cerebral Palsy | Source File(s) |
-|---|---|---|---|---|
-| 1 | [https://blog.miguelgrinberg.com/post/building-an-arduino-robot-part-ii-programming-the-arduino](https://blog.miguelgrinberg.com/post/building-an-arduino-robot-part-ii-programming-the-arduino) | **High** | Embedded hardware/Arduino/robotics guide—useful for building adaptive switches, assistive controllers, or rehab devices for Cerebral Palsy. | `extracted_content.txt` |
-| 2 | [https://dronebotworkshop.com/elegoo-robot-car-part-3/](https://dronebotworkshop.com/elegoo-robot-car-part-3/) | **High** | Embedded hardware/Arduino/robotics guide—useful for building adaptive switches, assistive controllers, or rehab devices for Cerebral Palsy. | `extracted_content.txt` |
-| 3 | [https://nosaed.com/%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d9%84%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%b0%d9%88%d9%8a-%d8%a7%d9%84%d8%a5%d8%b9%d8%a7%d9%82%d8%a9-%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%8a%d9%87/](https://nosaed.com/%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d9%84%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%b0%d9%88%d9%8a-%d8%a7%d9%84%d8%a5%d8%b9%d8%a7%d9%82%d8%a9-%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%8a%d9%87/) | **High** | Direct Arabic resource listing apps that assist people with disabilities (including motor/speech needs in Cerebral Palsy). | `extracted_content.txt` |
-| 4 | [https://www.tinkercad.com/things/3bH6sxdJBnt-bcd-to-seven-segment-decoder](https://www.tinkercad.com/things/3bH6sxdJBnt-bcd-to-seven-segment-decoder) | **High** | Embedded hardware/Arduino/robotics guide—useful for building adaptive switches, assistive controllers, or rehab devices for Cerebral Palsy. | `extracted_content.txt` |
-| 5 | [https://www.tinkercad.com/things/6VOoPb3mR8Y-auto-2wd](https://www.tinkercad.com/things/6VOoPb3mR8Y-auto-2wd) | **High** | Embedded hardware/Arduino/robotics guide—useful for building adaptive switches, assistive controllers, or rehab devices for Cerebral Palsy. | `extracted_content.txt` |
-| 6 | [https://www.al-fanarmedia.org/ar/2024/05/%d8%a7%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%b7%d9%84%d8%a7%d8%a8-%d8%ba%d8%b2%d8%a9-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d8%a8%d8%ac%d8%a7/](https://www.al-fanarmedia.org/ar/2024/05/%d8%a7%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%b7%d9%84%d8%a7%d8%a8-%d8%ba%d8%b2%d8%a9-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d8%a8%d8%ac%d8%a7/) | **Low** | Regional education/volunteering initiative—minor relevance for community outreach or patient support programs. | `extracted_content.txt` |
-| 7 | [https://www.career209.com/2023/03/haya-karima-volunteering.html?m=1](https://www.career209.com/2023/03/haya-karima-volunteering.html?m=1) | **Low** | Regional education/volunteering initiative—minor relevance for community outreach or patient support programs. | `extracted_content.txt` |
+<details open>
+<summary>📑 Table of Contents (Open / Closed)</summary>
 
----
-[🏠 Master Index](../README.md) | [⭐ Cerebral Palsy Top Links](../cerebral-palsy-top-links.md) | [← Previous: APIs, GitHub, Playgrounds & Dev Tools](../04-apis-and-dev-tools/links.md) | [Next: Learning Roadmaps, Courses, Books & Cheat Sheets →](../06-learning-roadmaps-and-courses/links.md)
+- [Overview](#overview)
+- [Folder Tree](#folder-tree)
+- [Quick Bash Setup](#quick-bash-setup)
+
+</details>
+
+## Overview
+
+This document covers embedded hardware, Arduino robotics, and accessibility resources useful for building adaptive switches, custom controllers, and low-cost rehabilitation aids for Cerebral Palsy.
+
+## Folder Tree
+
+```text
+05-assistive-hardware-and-accessibility/
+├── arduino-and-rehab-robotics.md
+├── community-and-outreach.md
+└── links.md  <-- (this file)
+```
+
+## Quick Bash Setup
+
+```bash
+mkdir -p hardware/adaptive_switch
+ls -la hardware/
+```
+
+All **6 active links** in `05-assistive-hardware-and-accessibility/` have been split into **2 focused Markdown files** (dead links removed):
+
+| # | File | Topic | Links |
+|---|---|---|---:|
+| 1 | [arduino-and-rehab-robotics.md](./arduino-and-rehab-robotics.md) | 🤖 Arduino & Rehab Robotics Hardware | 4 |
+| 2 | [community-and-outreach.md](./community-and-outreach.md) | 🤝 Community & Outreach Initiatives | 2 |
