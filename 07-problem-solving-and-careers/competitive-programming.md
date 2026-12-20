@@ -12,12 +12,6 @@
 - [Folder Tree](#folder-tree)
 - [Quick Bash Setup](#quick-bash-setup)
   - [1. https://c2-ladders-juol.onrender.com/](#1-httpsc2-ladders-juolonrendercomhttpsc2-ladders-juolonrendercom)
-  - [2. https://codeforces.com/contestInvitation/d7bcaf3e18a2412880bec7527581a7c24eca27f6](#2-httpscodeforcescomcontestinvitationd7bcaf3e18a2412880bec7527581a7c24eca27f6httpscodeforcescomcontestinvitationd7bcaf3e18a2412880bec7527581a7c24eca27f6)
-  - [3. https://codeforces.com/group/Rilx5irOux/contest/532374](#3-httpscodeforcescomgrouprilx5irouxcontest532374httpscodeforcescomgrouprilx5irouxcontest532374)
-  - [4. https://codeforces.com/group/Rilx5irOux/contests](#4-httpscodeforcescomgrouprilx5irouxcontestshttpscodeforcescomgrouprilx5irouxcontests)
-  - [5. https://codeforces.com/group/swEqtABRxe/contests](#5-httpscodeforcescomgroupsweqtabrxecontestshttpscodeforcescomgroupsweqtabrxecontests)
-  - [6. https://codeforces.com/group/TQW9Aqd7NB](#6-httpscodeforcescomgrouptqw9aqd7nbhttpscodeforcescomgrouptqw9aqd7nb)
-  - [7. https://codeforces.com/problemset/page/2?order=BY_RATING_ASC](#7-httpscodeforcescomproblemsetpage2orderby_rating_aschttpscodeforcescomproblemsetpage2orderby_rating_asc)
   - [8. https://cses.fi/problemset/](#8-httpscsesfiproblemsethttpscsesfiproblemset)
   - [9. https://edurev.in/question/536193/A-hash-table-of-length-10-uses-open-addressing-wit](#9-httpsedurevinquestion536193a-hash-table-of-length-10-uses-open-addressing-withttpsedurevinquestion536193a-hash-table-of-length-10-uses-open-addressing-wit)
   - [10. https://goo.gl/CEwCjS](#10-httpsgooglcewcjshttpsgooglcewcjs)
@@ -61,7 +55,7 @@ mkdir -p practice/algorithms
 cd practice/algorithms && ls -la
 ```
 
-Total active links: **27**
+Total active links: **15**
 
 ### 1. [https://c2-ladders-juol.onrender.com/](https://c2-ladders-juol.onrender.com/)
 - **Cerebral Palsy Relevance:** ⚪ Low
@@ -69,37 +63,31 @@ Total active links: **27**
 
 > Competitive programming & algorithms practice—sharpens general algorithmic thinking, not directly tied to Cerebral Palsy.
 
-### 2. [https://codeforces.com/contestInvitation/d7bcaf3e18a2412880bec7527581a7c24eca27f6](https://codeforces.com/contestInvitation/d7bcaf3e18a2412880bec7527581a7c24eca27f6)
 - **Cerebral Palsy Relevance:** ⚪ Low
 - **Source:** `extracted_content.txt`
 
 > Competitive programming & algorithms practice—sharpens general algorithmic thinking, not directly tied to Cerebral Palsy.
 
-### 3. [https://codeforces.com/group/Rilx5irOux/contest/532374](https://codeforces.com/group/Rilx5irOux/contest/532374)
 - **Cerebral Palsy Relevance:** ⚪ Low
 - **Source:** `extracted_content.txt`
 
 > Competitive programming & algorithms practice—sharpens general algorithmic thinking, not directly tied to Cerebral Palsy.
 
-### 4. [https://codeforces.com/group/Rilx5irOux/contests](https://codeforces.com/group/Rilx5irOux/contests)
 - **Cerebral Palsy Relevance:** ⚪ Low
 - **Source:** `promblem_solving._sheet.txt`
 
 > Competitive programming & algorithms practice—sharpens general algorithmic thinking, not directly tied to Cerebral Palsy.
 
-### 5. [https://codeforces.com/group/swEqtABRxe/contests](https://codeforces.com/group/swEqtABRxe/contests)
 - **Cerebral Palsy Relevance:** ⚪ Low
 - **Source:** `promblem_solving._sheet.txt`
 
 > Competitive programming & algorithms practice—sharpens general algorithmic thinking, not directly tied to Cerebral Palsy.
 
-### 6. [https://codeforces.com/group/TQW9Aqd7NB](https://codeforces.com/group/TQW9Aqd7NB)
 - **Cerebral Palsy Relevance:** ⚪ Low
 - **Source:** `promblem_solving._sheet.txt`
 
 > Competitive programming & algorithms practice—sharpens general algorithmic thinking, not directly tied to Cerebral Palsy.
 
-### 7. [https://codeforces.com/problemset/page/2?order=BY_RATING_ASC](https://codeforces.com/problemset/page/2?order=BY_RATING_ASC)
 - **Cerebral Palsy Relevance:** ⚪ Low
 - **Source:** `extracted_content.txt`
 
