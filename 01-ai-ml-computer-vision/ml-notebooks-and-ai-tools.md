@@ -36,7 +36,7 @@ pip install opencv-python torch torchvision tensorflow
 git clone https://github.com/luxonis/depthai.git
 ```
 
-Total active links: **21**
+Total active links: **19**
 
 > [!IMPORTANT]
 > These links directly support Cerebral Palsy workflows, research, or app development.
@@ -75,9 +75,7 @@ Total active links: **21**
    - ML/AI notebook environment or foundation resource—supports training and testing Cerebral Palsy diagnostic, gait, or speech models. *(`extracted_content.txt, mega.txt`)*
 17. **[High]** [https://www.youtube.com/results?search_query=+i+have+problem+in+instilation+in+tenser+flow](https://www.youtube.com/results?search_query=+i+have+problem+in+instilation+in+tenser+flow)
    - Core Computer Vision / Deep Learning library or tutorial—essential for gait analysis, pose estimation, and motor-therapy tracking in Cerebral Palsy. *(`extracted_content.txt`)*
-18. **[Medium]** [https://chat.openai.com/share/a9f871f1-ea75-4a2a-99d0-c402bf09e4c7](https://chat.openai.com/share/a9f871f1-ea75-4a2a-99d0-c402bf09e4c7)
    - AI assistant / prompt library—useful for drafting clinical/research workflows, patient-friendly explanations, or prototyping Cerebral Palsy tools. *(`apis.txt, extracted_content.txt`)*
-19. **[Medium]** [https://chatgpt.com/c/68242c84-3c84-8000-8326-b3297a77fba4](https://chatgpt.com/c/68242c84-3c84-8000-8326-b3297a77fba4)
    - AI assistant / prompt library—useful for drafting clinical/research workflows, patient-friendly explanations, or prototyping Cerebral Palsy tools. *(`extracted_content.txt`)*
 20. **[Medium]** [https://lmarena.ai/](https://lmarena.ai/)
    - AI assistant / prompt library—useful for drafting clinical/research workflows, patient-friendly explanations, or prototyping Cerebral Palsy tools. *(`extracted_content.txt`)*

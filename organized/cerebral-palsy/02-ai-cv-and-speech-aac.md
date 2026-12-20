@@ -37,7 +37,7 @@ cerebral-palsy/
 ls -la d:/Resourses/organized/cerebral-palsy/
 ```
 
-Total active links: **49**
+Total active links: **47**
 
 | # | Link | CP Relevance | How It Helps in Cerebral Palsy | Source File(s) |
 |---|---|---|---|---|
@@ -77,8 +77,6 @@ Total active links: **49**
 | 34 | [https://www.topview.ai/](https://www.topview.ai/) | **High** | ML/AI notebook environment or foundation resource—supports training and testing Cerebral Palsy diagnostic, gait, or speech models. | `extracted_content.txt` |
 | 35 | [https://www.youtube.com/@ai1998](https://www.youtube.com/@ai1998) | **High** | ML/AI notebook environment or foundation resource—supports training and testing Cerebral Palsy diagnostic, gait, or speech models. | `extracted_content.txt, mega.txt` |
 | 36 | [https://www.youtube.com/results?search_query=+i+have+problem+in+instilation+in+tenser+flow](https://www.youtube.com/results?search_query=+i+have+problem+in+instilation+in+tenser+flow) | **High** | Core Computer Vision / Deep Learning library or tutorial—essential for gait analysis, pose estimation, and motor-therapy tracking in Cerebral Palsy. | `extracted_content.txt` |
-| 37 | [https://chat.openai.com/share/a9f871f1-ea75-4a2a-99d0-c402bf09e4c7](https://chat.openai.com/share/a9f871f1-ea75-4a2a-99d0-c402bf09e4c7) | **Medium** | AI assistant / prompt library—useful for drafting clinical/research workflows, patient-friendly explanations, or prototyping Cerebral Palsy tools. | `apis.txt, extracted_content.txt` |
-| 38 | [https://chatgpt.com/c/68242c84-3c84-8000-8326-b3297a77fba4](https://chatgpt.com/c/68242c84-3c84-8000-8326-b3297a77fba4) | **Medium** | AI assistant / prompt library—useful for drafting clinical/research workflows, patient-friendly explanations, or prototyping Cerebral Palsy tools. | `extracted_content.txt` |
 | 39 | [https://colab.research.google.com/github/lawrencegranda/garbage_segmentation/blob/main/predictions_and_analysis.ipynb](https://colab.research.google.com/github/lawrencegranda/garbage_segmentation/blob/main/predictions_and_analysis.ipynb) | **Medium** | Image segmentation/classification example—transferable CV pipeline for medical imaging, posture segmentation, or hand-tracking in Cerebral Palsy. | `extracted_content.txt` |
 | 40 | [https://github.com/JinZhuXing/Fingerprint_TF](https://github.com/JinZhuXing/Fingerprint_TF) | **Medium** | Image segmentation/classification example—transferable CV pipeline for medical imaging, posture segmentation, or hand-tracking in Cerebral Palsy. | `extracted_content.txt` |
 | 41 | [https://github.com/opengeos/segment-geospatial](https://github.com/opengeos/segment-geospatial) | **Medium** | Image segmentation/classification example—transferable CV pipeline for medical imaging, posture segmentation, or hand-tracking in Cerebral Palsy. | `extracted_content.txt` |
