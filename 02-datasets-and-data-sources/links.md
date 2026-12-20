@@ -1,0 +1,43 @@
+# Datasets & Health/Open Data Sources
+
+[🏠 Master Index](../README.md) | [⭐ Cerebral Palsy Top Links](../cerebral-palsy-top-links.md) | [← Previous: AI, Machine Learning, Computer Vision & Speech](../01-ai-ml-computer-vision/links.md) | [Next: Mobile (Flutter), Web & Backend (Django/Python/DB) →](../03-mobile-web-and-backend/links.md)
+
+Total unique links in this folder: **32**
+
+| # | Link | CP Relevance | How It Helps in Cerebral Palsy | Source File(s) |
+|---|---|---|---|---|
+| 1 | [http://www.computervisiononline.com/dataset](http://www.computervisiononline.com/dataset) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 2 | [https://academictorrents.com/](https://academictorrents.com/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `apis.txt, datasets.txt` |
+| 3 | [https://archive.ics.uci.edu/ml/index.php](https://archive.ics.uci.edu/ml/index.php) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `apis.txt, datasets.txt` |
+| 4 | [https://azure.microsoft.com/en-us/services/open-datasets/](https://azure.microsoft.com/en-us/services/open-datasets/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 5 | [https://cseweb.ucsd.edu/~jmcauley/datasets.html](https://cseweb.ucsd.edu/~jmcauley/datasets.html) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 6 | [https://data.gov.in/](https://data.gov.in/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `apis.txt, datasets.txt` |
+| 7 | [https://data.humdata.org/](https://data.humdata.org/) | **High** | Global health & humanitarian data portal (WHO/HDX)—authoritative source for disability, neurodevelopmental, and Cerebral Palsy epidemiology data. | `datasets.txt` |
+| 8 | [https://data.world/](https://data.world/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 9 | [https://data.worldbank.org/](https://data.worldbank.org/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `apis.txt, datasets.txt` |
+| 10 | [https://datasetsearch.research.google.com/](https://datasetsearch.research.google.com/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 11 | [https://datasimplifier.com/best-data-analyst-projects-for-freshers/](https://datasimplifier.com/best-data-analyst-projects-for-freshers/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 12 | [https://dumps.wikimedia.org/](https://dumps.wikimedia.org/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 13 | [https://ieee-dataport.org/](https://ieee-dataport.org/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 14 | [https://index.quantumstat.com/](https://index.quantumstat.com/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 15 | [https://public.roboflow.com/](https://public.roboflow.com/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `apis.txt, datasets.txt` |
+| 16 | [https://registry.opendata.aws/](https://registry.opendata.aws/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `apis.txt, datasets.txt` |
+| 17 | [https://vision.in.tum.de/data/datasets](https://vision.in.tum.de/data/datasets) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `apis.txt, datasets.txt` |
+| 18 | [https://www.data.gov/](https://www.data.gov/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `apis.txt, datasets.txt` |
+| 19 | [https://www.kaggle.com/datasets](https://www.kaggle.com/datasets) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `apis.txt, datasets.txt` |
+| 20 | [https://www.kaggle.com/datasets/parohod/warp-waste-recycling-plant-dataset](https://www.kaggle.com/datasets/parohod/warp-waste-recycling-plant-dataset) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `extracted_content.txt` |
+| 21 | [https://www.opendatanetwork.com/](https://www.opendatanetwork.com/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 22 | [https://www.reddit.com/r/datasets/](https://www.reddit.com/r/datasets/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 23 | [https://www.visualdata.io/](https://www.visualdata.io/) | **High** | Open dataset repository/search engine—useful for finding Cerebral Palsy gait, MRI, EEG, speech, or pose-estimation datasets. | `datasets.txt` |
+| 24 | [https://www.who.int/data](https://www.who.int/data) | **High** | Global health & humanitarian data portal (WHO/HDX)—authoritative source for disability, neurodevelopmental, and Cerebral Palsy epidemiology data. | `datasets.txt` |
+| 25 | [https://crime-data-explorer.fr.cloud.gov/](https://crime-data-explorer.fr.cloud.gov/) | **Low** | General non-medical dataset (film, crime, finance, weather, news)—only useful for practicing data-cleaning before working on Cerebral Palsy data. | `datasets.txt` |
+| 26 | [https://data.fivethirtyeight.com/](https://data.fivethirtyeight.com/) | **Low** | General non-medical dataset (film, crime, finance, weather, news)—only useful for practicing data-cleaning before working on Cerebral Palsy data. | `datasets.txt` |
+| 27 | [https://data.nasdaq.com/](https://data.nasdaq.com/) | **Low** | General non-medical dataset (film, crime, finance, weather, news)—only useful for practicing data-cleaning before working on Cerebral Palsy data. | `apis.txt, datasets.txt` |
+| 28 | [https://github.com/BuzzFeedNews/everything](https://github.com/BuzzFeedNews/everything) | **Low** | General non-medical dataset (film, crime, finance, weather, news)—only useful for practicing data-cleaning before working on Cerebral Palsy data. | `datasets.txt` |
+| 29 | [https://www.bfi.org.uk/data-statistics](https://www.bfi.org.uk/data-statistics) | **Low** | General non-medical dataset (film, crime, finance, weather, news)—only useful for practicing data-cleaning before working on Cerebral Palsy data. | `datasets.txt` |
+| 30 | [https://www.imdb.com/interfaces/](https://www.imdb.com/interfaces/) | **Low** | General non-medical dataset (film, crime, finance, weather, news)—only useful for practicing data-cleaning before working on Cerebral Palsy data. | `apis.txt, datasets.txt` |
+| 31 | [https://www.ncdc.noaa.gov/cdo-web/](https://www.ncdc.noaa.gov/cdo-web/) | **Low** | General non-medical dataset (film, crime, finance, weather, news)—only useful for practicing data-cleaning before working on Cerebral Palsy data. | `datasets.txt` |
+| 32 | [https://www.yelp.com/dataset](https://www.yelp.com/dataset) | **Low** | General non-medical dataset (film, crime, finance, weather, news)—only useful for practicing data-cleaning before working on Cerebral Palsy data. | `apis.txt, datasets.txt` |
+
+---
+[🏠 Master Index](../README.md) | [⭐ Cerebral Palsy Top Links](../cerebral-palsy-top-links.md) | [← Previous: AI, Machine Learning, Computer Vision & Speech](../01-ai-ml-computer-vision/links.md) | [Next: Mobile (Flutter), Web & Backend (Django/Python/DB) →](../03-mobile-web-and-backend/links.md)
